@@ -1,63 +1,56 @@
 "use client";
-import { Github, Mail, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
 import { Navigation } from "../components/nav";
 import { Card } from "../components/card";
 
 const socials = [
-	{
-		icon: <Twitter size={20} />,
-		href: "https://twitter.com/saulius d3v_",
-		label: "Twitter",
-		handle: "@saulius d3v_",
-	},
-	{
-		icon: <Mail size={20} />,
-		href: "mailto:dev@saulius d3v.com",
-		label: "Email",
-		handle: "dev@saulius d3v.com",
-	},
-	{
-		icon: <Github size={20} />,
-		href: "https://github.com/saulius d3v",
-		label: "Github",
-		handle: "saulius d3v",
-	},
+  {
+    icon: <Mail size={20} />,
+    href: "mailto:azuolasbalbieris@gmail.com",
+    label: "Email",
+    handle: "azuolasbalbieris@gmail.com",
+  },
+  {
+    icon: <Github size={20} />,
+    href: "https://github.com/SauliusDev",
+    label: "GitHub",
+    handle: "SauliusDev",
+  },
+  {
+    icon: <Linkedin size={20} />,
+    href: "https://www.linkedin.com/in/azuolas-saulius/",
+    label: "LinkedIn",
+    handle: "azuolas-saulius",
+  },
 ];
 
-export default function Example() {
-	return (
-		<div className=" bg-gradient-to-tl from-zinc-900/0 via-zinc-900 to-zinc-900/0">
-			<Navigation />
-			<div className="container flex items-center justify-center min-h-screen px-4 mx-auto">
-				<div className="grid w-full grid-cols-1 gap-8 mx-auto mt-32 sm:mt-0 sm:grid-cols-3 lg:gap-16">
-					{socials.map((s) => (
-						<Card>
-							<Link
-								href={s.href}
-								target="_blank"
-								className="p-4 relative flex flex-col items-center gap-4 duration-700 group md:gap-8 md:py-24  lg:pb-48  md:p-16"
-							>
-								<span
-									className="absolute w-px h-2/3 bg-gradient-to-b from-zinc-500 via-zinc-500/50 to-transparent"
-									aria-hidden="true"
-								/>
-								<span className="relative z-10 flex items-center justify-center w-12 h-12 text-sm duration-1000 border rounded-full text-zinc-200 group-hover:text-white group-hover:bg-zinc-900 border-zinc-500 bg-zinc-900 group-hover:border-zinc-200 drop-shadow-orange">
-									{s.icon}
-								</span>{" "}
-								<div className="z-10 flex flex-col items-center">
-									<span className="lg:text-xl font-medium duration-150 xl:text-3xl text-zinc-200 group-hover:text-white font-display">
-										{s.handle}
-									</span>
-									<span className="mt-4 text-sm text-center duration-1000 text-zinc-400 group-hover:text-zinc-200">
-										{s.label}
-									</span>
-								</div>
-							</Link>
-						</Card>
-					))}
-				</div>
-			</div>
-		</div>
-	);
+export default function ContactPage() {
+  return (
+    <div className="wave-bg min-h-screen">
+      <Navigation />
+      <div className="container mx-auto flex min-h-screen items-center justify-center px-4">
+        <div className="mx-auto mt-32 grid w-full grid-cols-1 gap-8 sm:mt-0 sm:grid-cols-3 lg:gap-16">
+          {socials.map((s) => (
+            <Card key={s.href}>
+              <Link href={s.href} target="_blank" className="group relative flex flex-col items-center gap-4 p-4 py-16 duration-700 md:gap-8 md:p-12 lg:pb-36">
+                <span className="absolute h-2/3 w-px bg-gradient-to-b from-sky-300/60 via-sky-500/30 to-transparent" aria-hidden="true" />
+                <span className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-sky-300/25 bg-sky-950/60 text-sm text-sky-100 duration-500 group-hover:border-sky-200 group-hover:bg-sky-900">
+                  {s.icon}
+                </span>
+                <div className="z-10 flex flex-col items-center text-center">
+                  <span className="break-all font-display text-lg font-medium text-sky-50 duration-150 group-hover:text-white xl:text-2xl">
+                    {s.handle}
+                  </span>
+                  <span className="mt-4 text-sm text-sky-100/55 duration-500 group-hover:text-sky-100/80">
+                    {s.label}
+                  </span>
+                </div>
+              </Link>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
 }

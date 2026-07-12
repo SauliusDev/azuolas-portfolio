@@ -1,6 +1,6 @@
-# Azuolas Balbieris portfolio site
+# saulius d3v portfolio
 
-Client focused Next.js portfolio adapted from the minimalist Vercel portfolio template style.
+Minimal Next.js portfolio based on the chronark/Vercel portfolio template, adapted for freelance SaaS, automation, AI agent, mobile, and data-system case studies.
 
 ## Local development
 
@@ -9,10 +9,12 @@ npm install
 npm run dev
 ```
 
-## Deploy on Vercel
+## Production check
 
-Import `portfolio/site` as the project root in Vercel, then deploy with the default Next.js settings.
+```bash
+npm run build
+```
 
-## Content source
+## Deploy
 
-Project copy and images are taken from `../projects/*/prod` and summarized in `data/projects.ts`.
+The project is deployed on Vercel at https://saulius-d3v-portfolio.vercel.app.

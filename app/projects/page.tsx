@@ -4,11 +4,9 @@ import { allProjects } from "../../.contentlayer/generated";
 import { Navigation } from "../components/nav";
 import { Card } from "../components/card";
 import { Article } from "./article";
-import { Eye } from "lucide-react";
+import { assetsFor } from "./project-assets";
 
 export default async function ProjectsPage() {
-  const views = Object.fromEntries(allProjects.map((p) => [p.slug, 0])) as Record<string, number>;
-
   const featured = allProjects.find((project) => project.slug === "buff-scout-saas")!;
   const top2 = allProjects.find((project) => project.slug === "etsy-ecommerce-automation")!;
   const top3 = allProjects.find((project) => project.slug === "mobile-apps")!;
@@ -25,101 +23,72 @@ export default async function ProjectsPage() {
         new Date(b.date ?? Number.POSITIVE_INFINITY).getTime() -
         new Date(a.date ?? Number.POSITIVE_INFINITY).getTime(),
     );
+  const featuredAssets = assetsFor(featured.slug);
 
   return (
-    <div className="relative pb-16">
+    <div className="wave-bg relative min-h-screen pb-16">
       <Navigation />
-      <div className="px-6 pt-20 mx-auto space-y-8 max-w-7xl lg:px-8 md:space-y-16 md:pt-24 lg:pt-32">
-        <div className="max-w-2xl mx-auto lg:mx-0">
-          <h2 className="text-3xl font-bold tracking-tight text-zinc-100 sm:text-4xl">
+      <div className="mx-auto max-w-7xl space-y-8 px-6 pt-24 lg:px-8 md:space-y-16 md:pt-28 lg:pt-36">
+        <div className="mx-auto max-w-2xl lg:mx-0">
+          <p className="text-xs uppercase tracking-[0.34em] text-sky-300/60">Selected client work</p>
+          <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-sky-50 sm:text-5xl">
             Projects
           </h2>
-          <p className="mt-4 text-zinc-400">
-            Freelance-focused case studies across SaaS, automation, AI agents, mobile, and data systems.
+          <p className="mt-4 leading-7 text-slate-300/75">
+            Minimal case studies across SaaS, automation, AI agents, mobile, and data systems, with real screenshots wherever the project has safe public visuals.
           </p>
         </div>
-        <div className="w-full h-px bg-zinc-800" />
+        <div className="h-px w-full wave-line" />
 
-        <div className="grid grid-cols-1 gap-8 mx-auto lg:grid-cols-2 ">
+        <div className="mx-auto grid grid-cols-1 gap-8 lg:grid-cols-2">
           <Card>
             <Link href={`/projects/${featured.slug}`}>
-              <article className="relative w-full h-full p-4 md:p-8">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="text-xs text-zinc-100">
-                    {featured.date ? (
-                      <time dateTime={new Date(featured.date).toISOString()}>
-                        {Intl.DateTimeFormat(undefined, {
-                          dateStyle: "medium",
-                        }).format(new Date(featured.date))}
-                      </time>
-                    ) : (
-                      <span>SOON</span>
-                    )}
-                  </div>
-                  <span className="flex items-center gap-1 text-xs text-zinc-500">
-                    <Eye className="w-4 h-4" />{" "}
-                    {Intl.NumberFormat("en-US", { notation: "compact" }).format(
-                      views[featured.slug] ?? 0,
-                    )}
-                  </span>
+              <article className="relative h-full overflow-hidden">
+                <div className="relative aspect-[16/9] overflow-hidden bg-slate-950">
+                  <img src={featuredAssets.images[0]} alt={`${featured.title} preview`} className="h-full w-full object-cover opacity-100 transition duration-700 group-hover:scale-[1.03]" />
                 </div>
-
-                <h2
-                  id="featured-post"
-                  className="mt-4 text-3xl font-bold text-zinc-100 group-hover:text-white sm:text-4xl font-display"
-                >
-                  {featured.title}
-                </h2>
-                <p className="mt-4 leading-8 duration-150 text-zinc-400 group-hover:text-zinc-300">
-                  {featured.description}
-                </p>
-                <div className="absolute bottom-4 md:bottom-8">
-                  <p className="hidden text-zinc-200 hover:text-zinc-50 lg:block">
-                    Read more <span aria-hidden="true">&rarr;</span>
+                <div className="p-5 md:p-8">
+                  <div className="text-xs text-sky-200/55">Featured build</div>
+                  <h2 className="mt-4 font-display text-3xl font-bold text-sky-50 group-hover:text-white sm:text-4xl">
+                    {featured.title}
+                  </h2>
+                  <p className="mt-4 leading-8 text-slate-300/75 group-hover:text-slate-200">
+                    {featured.description}
                   </p>
+                  <div className="mt-6 flex flex-wrap gap-2">
+                    {featuredAssets.metrics.map((metric) => (
+                      <span key={metric} className="rounded-full border border-sky-300/15 bg-sky-300/5 px-3 py-1 text-xs text-sky-100/75">
+                        {metric}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </article>
             </Link>
           </Card>
 
-          <div className="flex flex-col w-full gap-8 mx-auto border-t border-gray-900/10 lg:mx-0 lg:border-t-0 ">
+          <div className="mx-auto flex w-full flex-col gap-8 border-t border-sky-900/20 lg:mx-0 lg:border-t-0">
             {[top2, top3].map((project) => (
               <Card key={project.slug}>
-                <Article project={project} views={views[project.slug] ?? 0} />
+                <Article project={project} />
               </Card>
             ))}
           </div>
         </div>
-        <div className="hidden w-full h-px md:block bg-zinc-800" />
+        <div className="hidden h-px w-full wave-line md:block" />
 
-        <div className="grid grid-cols-1 gap-4 mx-auto lg:mx-0 md:grid-cols-3">
-          <div className="grid grid-cols-1 gap-4">
-            {sorted
-              .filter((_, i) => i % 3 === 0)
-              .map((project) => (
-                <Card key={project.slug}>
-                  <Article project={project} views={views[project.slug] ?? 0} />
-                </Card>
-              ))}
-          </div>
-          <div className="grid grid-cols-1 gap-4">
-            {sorted
-              .filter((_, i) => i % 3 === 1)
-              .map((project) => (
-                <Card key={project.slug}>
-                  <Article project={project} views={views[project.slug] ?? 0} />
-                </Card>
-              ))}
-          </div>
-          <div className="grid grid-cols-1 gap-4">
-            {sorted
-              .filter((_, i) => i % 3 === 2)
-              .map((project) => (
-                <Card key={project.slug}>
-                  <Article project={project} views={views[project.slug] ?? 0} />
-                </Card>
-              ))}
-          </div>
+        <div className="mx-auto grid grid-cols-1 gap-4 lg:mx-0 md:grid-cols-3">
+          {[0, 1, 2].map((column) => (
+            <div key={column} className="grid grid-cols-1 gap-4">
+              {sorted
+                .filter((_, i) => i % 3 === column)
+                .map((project) => (
+                  <Card key={project.slug}>
+                    <Article project={project} />
+                  </Card>
+                ))}
+            </div>
+          ))}
         </div>
       </div>
     </div>

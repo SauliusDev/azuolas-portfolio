@@ -3,20 +3,21 @@ import { Metadata } from "next";
 import { Analytics } from "./components/analytics";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://saulius-d3v-portfolio.vercel.app"),
   title: {
-    default: "saulius d3v.com",
-    template: "%s | saulius d3v.com",
+    default: "saulius d3v",
+    template: "%s | saulius d3v",
   },
   description: "Freelance software portfolio for SaaS, automation, AI agents, mobile apps, and data systems.",
   openGraph: {
-    title: "saulius d3v.com",
+    title: "saulius d3v",
     description:
       "Freelance software portfolio for SaaS, automation, AI agents, mobile apps, and data systems.",
-    url: "https://saulius-d3v.vercel.app",
-    siteName: "saulius d3v.com",
+    url: "https://saulius-d3v-portfolio.vercel.app",
+    siteName: "saulius d3v",
     images: [
       {
-        url: "https://saulius-d3v.vercel.app/og.png",
+        url: "/og.png",
         width: 1920,
         height: 1080,
       },
@@ -40,6 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
   },
   icons: {
+    icon: "/favicon.png",
     shortcut: "/favicon.png",
   },
 };
