@@ -1,0 +1,21 @@
+{
+  "published": true,
+  "title": "Quant Trading Research System",
+  "description": "Personal research system for market data, factor research, backtesting, risk metrics, monitoring, and a custom screener.",
+  "date": "2026-03-01T00:00:00.000Z",
+  "body": {
+    "raw": "\nPersonal WIP quant research system covering data collection, preprocessing, factor research, backtesting, risk metrics, monitoring, execution research, and a custom market screener.\n\nThe public version shows the system shape: adapters for market data, cleaning and validation, a research loop for factor testing, backtests, risk checks, monitoring, and a path toward execution.\n\nStrategy logic is intentionally omitted.\n",
+    "code": "var Component=(()=>{var h=Object.create;var s=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var p=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,u=Object.prototype.hasOwnProperty;var f=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports),x=(e,t)=>{for(var r in t)s(e,r,{get:t[r],enumerable:!0})},c=(e,t,r,o)=>{if(t&&typeof t==\"object\"||typeof t==\"function\")for(let a of p(t))!u.call(e,a)&&a!==r&&s(e,a,{get:()=>t[a],enumerable:!(o=l(t,a))||o.enumerable});return e};var k=(e,t,r)=>(r=e!=null?h(g(e)):{},c(t||!e||!e.__esModule?s(r,\"default\",{value:e,enumerable:!0}):r,e)),b=e=>c(s({},\"__esModule\",{value:!0}),e);var m=f((D,i)=>{i.exports=_jsx_runtime});var w={};x(w,{default:()=>_,frontmatter:()=>j});var n=k(m()),j={title:\"Quant Trading Research System\",description:\"Personal research system for market data, factor research, backtesting, risk metrics, monitoring, and a custom screener.\",date:new Date(17723232e5),published:!0};function d(e){let t=Object.assign({p:\"p\"},e.components);return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(t.p,{children:\"Personal WIP quant research system covering data collection, preprocessing, factor research, backtesting, risk metrics, monitoring, execution research, and a custom market screener.\"}),`\n`,(0,n.jsx)(t.p,{children:\"The public version shows the system shape: adapters for market data, cleaning and validation, a research loop for factor testing, backtests, risk checks, monitoring, and a path toward execution.\"}),`\n`,(0,n.jsx)(t.p,{children:\"Strategy logic is intentionally omitted.\"})]})}function y(e={}){let{wrapper:t}=e.components||{};return t?(0,n.jsx)(t,Object.assign({},e,{children:(0,n.jsx)(d,e)})):d(e)}var _=y;return b(w);})();\n;return Component;"
+  },
+  "_id": "projects/quant-trading-web3-ml-etl.mdx",
+  "_raw": {
+    "sourceFilePath": "projects/quant-trading-web3-ml-etl.mdx",
+    "sourceFileName": "quant-trading-web3-ml-etl.mdx",
+    "sourceFileDir": "projects",
+    "contentType": "mdx",
+    "flattenedPath": "projects/quant-trading-web3-ml-etl"
+  },
+  "type": "Project",
+  "path": "/projects/quant-trading-web3-ml-etl",
+  "slug": "quant-trading-web3-ml-etl"
+}

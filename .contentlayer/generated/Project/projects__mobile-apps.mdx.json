@@ -1,0 +1,21 @@
+{
+  "published": true,
+  "title": "Native Android App Portfolio",
+  "description": "Five solo-built mobile apps across Android, Kotlin, Java, Jetpack Compose, Flutter, Firebase, scraping, and release work.",
+  "date": "2023-01-01T00:00:00.000Z",
+  "body": {
+    "raw": "\nA portfolio of five mobile projects: an Eduka school diary client, a Lithuanian language helper, a stock sector tracker, a sleep audiobook timer, and a voice journaling app.\n\nThe work covers long-term native Android maintenance, custom HTTP clients, scraped service integrations, AES-encrypted login, Firebase Crashlytics/Analytics, Jetpack Compose, and newer Flutter builds.\n\n**Proof:** 5 solo-built apps, 120 commits over about 2 years on Eduka, 13 months of releases on Lithuanian Language Helper.\n",
+    "code": "var Component=(()=>{var d=Object.create;var a=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var m=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,h=Object.prototype.hasOwnProperty;var b=(n,e)=>()=>(e||n((e={exports:{}}).exports,e),e.exports),f=(n,e)=>{for(var o in e)a(n,o,{get:e[o],enumerable:!0})},i=(n,e,o,s)=>{if(e&&typeof e==\"object\"||typeof e==\"function\")for(let r of m(e))!h.call(n,r)&&r!==o&&a(n,r,{get:()=>e[r],enumerable:!(s=u(e,r))||s.enumerable});return n};var j=(n,e,o)=>(o=n!=null?d(g(n)):{},i(e||!n||!n.__esModule?a(o,\"default\",{value:n,enumerable:!0}):o,n)),k=n=>i(a({},\"__esModule\",{value:!0}),n);var l=b((y,c)=>{c.exports=_jsx_runtime});var F={};f(F,{default:()=>A,frontmatter:()=>v});var t=j(l()),v={title:\"Native Android App Portfolio\",description:\"Five solo-built mobile apps across Android, Kotlin, Java, Jetpack Compose, Flutter, Firebase, scraping, and release work.\",date:new Date(16725312e5),published:!0};function p(n){let e=Object.assign({p:\"p\",strong:\"strong\"},n.components);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(e.p,{children:\"A portfolio of five mobile projects: an Eduka school diary client, a Lithuanian language helper, a stock sector tracker, a sleep audiobook timer, and a voice journaling app.\"}),`\n`,(0,t.jsx)(e.p,{children:\"The work covers long-term native Android maintenance, custom HTTP clients, scraped service integrations, AES-encrypted login, Firebase Crashlytics/Analytics, Jetpack Compose, and newer Flutter builds.\"}),`\n`,(0,t.jsxs)(e.p,{children:[(0,t.jsx)(e.strong,{children:\"Proof:\"}),\" 5 solo-built apps, 120 commits over about 2 years on Eduka, 13 months of releases on Lithuanian Language Helper.\"]})]})}function x(n={}){let{wrapper:e}=n.components||{};return e?(0,t.jsx)(e,Object.assign({},n,{children:(0,t.jsx)(p,n)})):p(n)}var A=x;return k(F);})();\n;return Component;"
+  },
+  "_id": "projects/mobile-apps.mdx",
+  "_raw": {
+    "sourceFilePath": "projects/mobile-apps.mdx",
+    "sourceFileName": "mobile-apps.mdx",
+    "sourceFileDir": "projects",
+    "contentType": "mdx",
+    "flattenedPath": "projects/mobile-apps"
+  },
+  "type": "Project",
+  "path": "/projects/mobile-apps",
+  "slug": "mobile-apps"
+}

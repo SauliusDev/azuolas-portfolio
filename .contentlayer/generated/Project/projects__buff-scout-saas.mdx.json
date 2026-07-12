@@ -1,0 +1,22 @@
+{
+  "published": true,
+  "title": "Buff Scout SaaS Browser Extension",
+  "description": "Paid Chrome MV3 extension and Flask SaaS backend for CS skin traders, with Steam login, Stripe subscriptions, account dashboard, docs, and market overlays.",
+  "date": "2024-01-01T00:00:00.000Z",
+  "url": "https://buffscout.com/",
+  "body": {
+    "raw": "\nBuilt a paid Chrome MV3 extension and Flask SaaS site for CS skin traders. Buff Scout overlays market context directly on trading pages, including ratio, supply, ask price, and Pro filters.\n\nThe backend handles Steam OpenID login, extension auth, Stripe subscriptions, license activation, dashboard, docs, download, and pricing pages.\n\n**Proof:** 200+ users, about €500 earned after launch, $20 monthly Pro plan, real product site, auth, payments, docs, and extension UI.\n\n**Stack:** Chrome MV3, JavaScript, Flask, MySQL, Steam OpenID, Stripe.\n",
+    "code": "var Component=(()=>{var p=Object.create;var s=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var h=Object.getOwnPropertyNames;var m=Object.getPrototypeOf,S=Object.prototype.hasOwnProperty;var f=(t,n)=>()=>(n||t((n={exports:{}}).exports,n),n.exports),g=(t,n)=>{for(var a in n)s(t,a,{get:n[a],enumerable:!0})},i=(t,n,a,o)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let r of h(n))!S.call(t,r)&&r!==a&&s(t,r,{get:()=>n[r],enumerable:!(o=u(n,r))||o.enumerable});return t};var x=(t,n,a)=>(a=t!=null?p(m(t)):{},i(n||!t||!t.__esModule?s(a,\"default\",{value:t,enumerable:!0}):a,t)),b=t=>i(s({},\"__esModule\",{value:!0}),t);var d=f((_,c)=>{c.exports=_jsx_runtime});var C={};g(C,{default:()=>j,frontmatter:()=>k});var e=x(d()),k={title:\"Buff Scout SaaS Browser Extension\",description:\"Paid Chrome MV3 extension and Flask SaaS backend for CS skin traders, with Steam login, Stripe subscriptions, account dashboard, docs, and market overlays.\",date:new Date(17040672e5),published:!0,url:\"https://buffscout.com/\"};function l(t){let n=Object.assign({p:\"p\",strong:\"strong\"},t.components);return(0,e.jsxs)(e.Fragment,{children:[(0,e.jsx)(n.p,{children:\"Built a paid Chrome MV3 extension and Flask SaaS site for CS skin traders. Buff Scout overlays market context directly on trading pages, including ratio, supply, ask price, and Pro filters.\"}),`\n`,(0,e.jsx)(n.p,{children:\"The backend handles Steam OpenID login, extension auth, Stripe subscriptions, license activation, dashboard, docs, download, and pricing pages.\"}),`\n`,(0,e.jsxs)(n.p,{children:[(0,e.jsx)(n.strong,{children:\"Proof:\"}),\" 200+ users, about \\u20AC500 earned after launch, $20 monthly Pro plan, real product site, auth, payments, docs, and extension UI.\"]}),`\n`,(0,e.jsxs)(n.p,{children:[(0,e.jsx)(n.strong,{children:\"Stack:\"}),\" Chrome MV3, JavaScript, Flask, MySQL, Steam OpenID, Stripe.\"]})]})}function y(t={}){let{wrapper:n}=t.components||{};return n?(0,e.jsx)(n,Object.assign({},t,{children:(0,e.jsx)(l,t)})):l(t)}var j=y;return b(C);})();\n;return Component;"
+  },
+  "_id": "projects/buff-scout-saas.mdx",
+  "_raw": {
+    "sourceFilePath": "projects/buff-scout-saas.mdx",
+    "sourceFileName": "buff-scout-saas.mdx",
+    "sourceFileDir": "projects",
+    "contentType": "mdx",
+    "flattenedPath": "projects/buff-scout-saas"
+  },
+  "type": "Project",
+  "path": "/projects/buff-scout-saas",
+  "slug": "buff-scout-saas"
+}

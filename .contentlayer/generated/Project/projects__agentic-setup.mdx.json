@@ -1,0 +1,21 @@
+{
+  "published": true,
+  "title": "Advanced AI Agent Workspace",
+  "description": "Local-first AI agent environment with Hermes, Codex, RAGFlow, Supermemory, MCP tools, skills, notes, and private networking.",
+  "date": "2026-02-01T00:00:00.000Z",
+  "body": {
+    "raw": "\nBuilt a local-first AI agent environment connecting Hermes, Codex, RAGFlow, Supermemory, MCP tools, custom skills, Obsidian notes, and Tailscale networking.\n\nThe system gives agents persistent memory, private document retrieval, reusable workflow skills, and real tool access through terminal, files, browser, docs, and messaging while keeping private RAG and memory services off the public internet.\n\nPublic screenshots and copy avoid private IPs, tokens, machine paths, and personal memory contents.\n",
+    "code": "var Component=(()=>{var d=Object.create;var r=Object.defineProperty;var p=Object.getOwnPropertyDescriptor;var u=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,h=Object.prototype.hasOwnProperty;var f=(e,n)=>()=>(n||e((n={exports:{}}).exports,n),n.exports),v=(e,n)=>{for(var s in n)r(e,s,{get:n[s],enumerable:!0})},a=(e,n,s,i)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let o of u(n))!h.call(e,o)&&o!==s&&r(e,o,{get:()=>n[o],enumerable:!(i=p(n,o))||i.enumerable});return e};var w=(e,n,s)=>(s=e!=null?d(g(e)):{},a(n||!e||!e.__esModule?r(s,\"default\",{value:e,enumerable:!0}):s,e)),x=e=>a(r({},\"__esModule\",{value:!0}),e);var l=f((_,c)=>{c.exports=_jsx_runtime});var A={};v(A,{default:()=>y,frontmatter:()=>k});var t=w(l()),k={title:\"Advanced AI Agent Workspace\",description:\"Local-first AI agent environment with Hermes, Codex, RAGFlow, Supermemory, MCP tools, skills, notes, and private networking.\",date:new Date(1769904e6),published:!0};function m(e){let n=Object.assign({p:\"p\"},e.components);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(n.p,{children:\"Built a local-first AI agent environment connecting Hermes, Codex, RAGFlow, Supermemory, MCP tools, custom skills, Obsidian notes, and Tailscale networking.\"}),`\n`,(0,t.jsx)(n.p,{children:\"The system gives agents persistent memory, private document retrieval, reusable workflow skills, and real tool access through terminal, files, browser, docs, and messaging while keeping private RAG and memory services off the public internet.\"}),`\n`,(0,t.jsx)(n.p,{children:\"Public screenshots and copy avoid private IPs, tokens, machine paths, and personal memory contents.\"})]})}function b(e={}){let{wrapper:n}=e.components||{};return n?(0,t.jsx)(n,Object.assign({},e,{children:(0,t.jsx)(m,e)})):m(e)}var y=b;return x(A);})();\n;return Component;"
+  },
+  "_id": "projects/agentic-setup.mdx",
+  "_raw": {
+    "sourceFilePath": "projects/agentic-setup.mdx",
+    "sourceFileName": "agentic-setup.mdx",
+    "sourceFileDir": "projects",
+    "contentType": "mdx",
+    "flattenedPath": "projects/agentic-setup"
+  },
+  "type": "Project",
+  "path": "/projects/agentic-setup",
+  "slug": "agentic-setup"
+}

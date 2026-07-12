@@ -1,11 +1,12 @@
+import { withContentlayer } from "next-contentlayer";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    unoptimized: true,
-  },
-  turbopack: {
-    root: new URL(".", import.meta.url).pathname,
-  },
+	pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"],
+	output: "standalone",
+	experimental: {
+		mdxRs: true,
+	},
 };
 
-export default nextConfig;
+export default withContentlayer(nextConfig);

@@ -1,0 +1,23 @@
+{
+  "published": true,
+  "title": "Open Source AI Developer Tools",
+  "description": "Public AI developer tools for agent workflows, RAG document sync, voice dictation improvements, and shared project memory.",
+  "date": "2026-01-01T00:00:00.000Z",
+  "url": "https://github.com/SauliusDev/imp-agent",
+  "repository": "https://github.com/SauliusDev/imp-agent",
+  "body": {
+    "raw": "\nThese projects came from real friction in daily AI coding work.\n\nIMP Agent runs graph-based coding workflows through Claude Code, Codex CLI, or local commands with a local control plane. RAG Sync keeps source documents synced with RAGFlow using parser profiles, SQLite state, jobs, datasets, and chunk inspection.\n\nI also contributed language, task, hotkey, and paste behavior improvements to MySuperWhisper, and built mind for shared project context across AI coding tools.\n",
+    "code": "var Component=(()=>{var p=Object.create;var r=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var m=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,g=Object.prototype.hasOwnProperty;var f=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports),b=(e,t)=>{for(var n in t)r(e,n,{get:t[n],enumerable:!0})},i=(e,t,n,a)=>{if(t&&typeof t==\"object\"||typeof t==\"function\")for(let s of m(t))!g.call(e,s)&&s!==n&&r(e,s,{get:()=>t[s],enumerable:!(a=u(t,s))||a.enumerable});return e};var j=(e,t,n)=>(n=e!=null?p(h(e)):{},i(t||!e||!e.__esModule?r(n,\"default\",{value:e,enumerable:!0}):n,e)),x=e=>i(r({},\"__esModule\",{value:!0}),e);var d=f((I,c)=>{c.exports=_jsx_runtime});var A={};b(A,{default:()=>v,frontmatter:()=>w});var o=j(d()),w={title:\"Open Source AI Developer Tools\",description:\"Public AI developer tools for agent workflows, RAG document sync, voice dictation improvements, and shared project memory.\",date:new Date(17672256e5),published:!0,url:\"https://github.com/SauliusDev/imp-agent\",repository:\"https://github.com/SauliusDev/imp-agent\"};function l(e){let t=Object.assign({p:\"p\"},e.components);return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(t.p,{children:\"These projects came from real friction in daily AI coding work.\"}),`\n`,(0,o.jsx)(t.p,{children:\"IMP Agent runs graph-based coding workflows through Claude Code, Codex CLI, or local commands with a local control plane. RAG Sync keeps source documents synced with RAGFlow using parser profiles, SQLite state, jobs, datasets, and chunk inspection.\"}),`\n`,(0,o.jsx)(t.p,{children:\"I also contributed language, task, hotkey, and paste behavior improvements to MySuperWhisper, and built mind for shared project context across AI coding tools.\"})]})}function y(e={}){let{wrapper:t}=e.components||{};return t?(0,o.jsx)(t,Object.assign({},e,{children:(0,o.jsx)(l,e)})):l(e)}var v=y;return x(A);})();\n;return Component;"
+  },
+  "_id": "projects/opensource-ai-dev-tools.mdx",
+  "_raw": {
+    "sourceFilePath": "projects/opensource-ai-dev-tools.mdx",
+    "sourceFileName": "opensource-ai-dev-tools.mdx",
+    "sourceFileDir": "projects",
+    "contentType": "mdx",
+    "flattenedPath": "projects/opensource-ai-dev-tools"
+  },
+  "type": "Project",
+  "path": "/projects/opensource-ai-dev-tools",
+  "slug": "opensource-ai-dev-tools"
+}

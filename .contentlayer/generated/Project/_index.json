@@ -1,0 +1,131 @@
+[
+  {
+    "published": true,
+    "title": "Advanced AI Agent Workspace",
+    "description": "Local-first AI agent environment with Hermes, Codex, RAGFlow, Supermemory, MCP tools, skills, notes, and private networking.",
+    "date": "2026-02-01T00:00:00.000Z",
+    "body": {
+      "raw": "\nBuilt a local-first AI agent environment connecting Hermes, Codex, RAGFlow, Supermemory, MCP tools, custom skills, Obsidian notes, and Tailscale networking.\n\nThe system gives agents persistent memory, private document retrieval, reusable workflow skills, and real tool access through terminal, files, browser, docs, and messaging while keeping private RAG and memory services off the public internet.\n\nPublic screenshots and copy avoid private IPs, tokens, machine paths, and personal memory contents.\n",
+      "code": "var Component=(()=>{var d=Object.create;var r=Object.defineProperty;var p=Object.getOwnPropertyDescriptor;var u=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,h=Object.prototype.hasOwnProperty;var f=(e,n)=>()=>(n||e((n={exports:{}}).exports,n),n.exports),v=(e,n)=>{for(var s in n)r(e,s,{get:n[s],enumerable:!0})},a=(e,n,s,i)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let o of u(n))!h.call(e,o)&&o!==s&&r(e,o,{get:()=>n[o],enumerable:!(i=p(n,o))||i.enumerable});return e};var w=(e,n,s)=>(s=e!=null?d(g(e)):{},a(n||!e||!e.__esModule?r(s,\"default\",{value:e,enumerable:!0}):s,e)),x=e=>a(r({},\"__esModule\",{value:!0}),e);var l=f((_,c)=>{c.exports=_jsx_runtime});var A={};v(A,{default:()=>y,frontmatter:()=>k});var t=w(l()),k={title:\"Advanced AI Agent Workspace\",description:\"Local-first AI agent environment with Hermes, Codex, RAGFlow, Supermemory, MCP tools, skills, notes, and private networking.\",date:new Date(1769904e6),published:!0};function m(e){let n=Object.assign({p:\"p\"},e.components);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(n.p,{children:\"Built a local-first AI agent environment connecting Hermes, Codex, RAGFlow, Supermemory, MCP tools, custom skills, Obsidian notes, and Tailscale networking.\"}),`\n`,(0,t.jsx)(n.p,{children:\"The system gives agents persistent memory, private document retrieval, reusable workflow skills, and real tool access through terminal, files, browser, docs, and messaging while keeping private RAG and memory services off the public internet.\"}),`\n`,(0,t.jsx)(n.p,{children:\"Public screenshots and copy avoid private IPs, tokens, machine paths, and personal memory contents.\"})]})}function b(e={}){let{wrapper:n}=e.components||{};return n?(0,t.jsx)(n,Object.assign({},e,{children:(0,t.jsx)(m,e)})):m(e)}var y=b;return x(A);})();\n;return Component;"
+    },
+    "_id": "projects/agentic-setup.mdx",
+    "_raw": {
+      "sourceFilePath": "projects/agentic-setup.mdx",
+      "sourceFileName": "agentic-setup.mdx",
+      "sourceFileDir": "projects",
+      "contentType": "mdx",
+      "flattenedPath": "projects/agentic-setup"
+    },
+    "type": "Project",
+    "path": "/projects/agentic-setup",
+    "slug": "agentic-setup"
+  },
+  {
+    "published": true,
+    "title": "Buff Scout SaaS Browser Extension",
+    "description": "Paid Chrome MV3 extension and Flask SaaS backend for CS skin traders, with Steam login, Stripe subscriptions, account dashboard, docs, and market overlays.",
+    "date": "2024-01-01T00:00:00.000Z",
+    "url": "https://buffscout.com/",
+    "body": {
+      "raw": "\nBuilt a paid Chrome MV3 extension and Flask SaaS site for CS skin traders. Buff Scout overlays market context directly on trading pages, including ratio, supply, ask price, and Pro filters.\n\nThe backend handles Steam OpenID login, extension auth, Stripe subscriptions, license activation, dashboard, docs, download, and pricing pages.\n\n**Proof:** 200+ users, about €500 earned after launch, $20 monthly Pro plan, real product site, auth, payments, docs, and extension UI.\n\n**Stack:** Chrome MV3, JavaScript, Flask, MySQL, Steam OpenID, Stripe.\n",
+      "code": "var Component=(()=>{var p=Object.create;var s=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var h=Object.getOwnPropertyNames;var m=Object.getPrototypeOf,S=Object.prototype.hasOwnProperty;var f=(t,n)=>()=>(n||t((n={exports:{}}).exports,n),n.exports),g=(t,n)=>{for(var a in n)s(t,a,{get:n[a],enumerable:!0})},i=(t,n,a,o)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let r of h(n))!S.call(t,r)&&r!==a&&s(t,r,{get:()=>n[r],enumerable:!(o=u(n,r))||o.enumerable});return t};var x=(t,n,a)=>(a=t!=null?p(m(t)):{},i(n||!t||!t.__esModule?s(a,\"default\",{value:t,enumerable:!0}):a,t)),b=t=>i(s({},\"__esModule\",{value:!0}),t);var d=f((_,c)=>{c.exports=_jsx_runtime});var C={};g(C,{default:()=>j,frontmatter:()=>k});var e=x(d()),k={title:\"Buff Scout SaaS Browser Extension\",description:\"Paid Chrome MV3 extension and Flask SaaS backend for CS skin traders, with Steam login, Stripe subscriptions, account dashboard, docs, and market overlays.\",date:new Date(17040672e5),published:!0,url:\"https://buffscout.com/\"};function l(t){let n=Object.assign({p:\"p\",strong:\"strong\"},t.components);return(0,e.jsxs)(e.Fragment,{children:[(0,e.jsx)(n.p,{children:\"Built a paid Chrome MV3 extension and Flask SaaS site for CS skin traders. Buff Scout overlays market context directly on trading pages, including ratio, supply, ask price, and Pro filters.\"}),`\n`,(0,e.jsx)(n.p,{children:\"The backend handles Steam OpenID login, extension auth, Stripe subscriptions, license activation, dashboard, docs, download, and pricing pages.\"}),`\n`,(0,e.jsxs)(n.p,{children:[(0,e.jsx)(n.strong,{children:\"Proof:\"}),\" 200+ users, about \\u20AC500 earned after launch, $20 monthly Pro plan, real product site, auth, payments, docs, and extension UI.\"]}),`\n`,(0,e.jsxs)(n.p,{children:[(0,e.jsx)(n.strong,{children:\"Stack:\"}),\" Chrome MV3, JavaScript, Flask, MySQL, Steam OpenID, Stripe.\"]})]})}function y(t={}){let{wrapper:n}=t.components||{};return n?(0,e.jsx)(n,Object.assign({},t,{children:(0,e.jsx)(l,t)})):l(t)}var j=y;return b(C);})();\n;return Component;"
+    },
+    "_id": "projects/buff-scout-saas.mdx",
+    "_raw": {
+      "sourceFilePath": "projects/buff-scout-saas.mdx",
+      "sourceFileName": "buff-scout-saas.mdx",
+      "sourceFileDir": "projects",
+      "contentType": "mdx",
+      "flattenedPath": "projects/buff-scout-saas"
+    },
+    "type": "Project",
+    "path": "/projects/buff-scout-saas",
+    "slug": "buff-scout-saas"
+  },
+  {
+    "published": true,
+    "title": "Etsy Store Management System",
+    "description": "Private store operations dashboard with listings, orders, supplier costs, scheduler controls, live logs, metrics APIs, and VPS deployment.",
+    "date": "2025-01-01T00:00:00.000Z",
+    "body": {
+      "raw": "\nBuilt a private store management system for running operations from one dashboard. It brings together listing management, orders, supplier cost views, storefront metrics, scheduler controls, and live logs.\n\nThe system supports 1K+ active shop listings, 2K+ managed items, and 5K+ USD revenue, with 7 focused dashboard views backed by 35 API endpoints.\n\n**Stack:** Python, FastAPI, React, TypeScript, SQLite, systemd, Docker Compose, Prometheus, Loki.\n",
+      "code": "var Component=(()=>{var p=Object.create;var o=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var g=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,u=Object.prototype.hasOwnProperty;var y=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports),b=(t,e)=>{for(var n in e)o(t,n,{get:e[n],enumerable:!0})},a=(t,e,n,i)=>{if(e&&typeof e==\"object\"||typeof e==\"function\")for(let r of g(e))!u.call(t,r)&&r!==n&&o(t,r,{get:()=>e[r],enumerable:!(i=l(e,r))||i.enumerable});return t};var f=(t,e,n)=>(n=t!=null?p(h(t)):{},a(e||!t||!t.__esModule?o(n,\"default\",{value:t,enumerable:!0}):n,t)),x=t=>a(o({},\"__esModule\",{value:!0}),t);var d=y((w,c)=>{c.exports=_jsx_runtime});var S={};b(S,{default:()=>P,frontmatter:()=>v});var s=f(d()),v={title:\"Etsy Store Management System\",description:\"Private store operations dashboard with listings, orders, supplier costs, scheduler controls, live logs, metrics APIs, and VPS deployment.\",date:new Date(17356896e5),published:!0};function m(t){let e=Object.assign({p:\"p\",strong:\"strong\"},t.components);return(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(e.p,{children:\"Built a private store management system for running operations from one dashboard. It brings together listing management, orders, supplier cost views, storefront metrics, scheduler controls, and live logs.\"}),`\n`,(0,s.jsx)(e.p,{children:\"The system supports 1K+ active shop listings, 2K+ managed items, and 5K+ USD revenue, with 7 focused dashboard views backed by 35 API endpoints.\"}),`\n`,(0,s.jsxs)(e.p,{children:[(0,s.jsx)(e.strong,{children:\"Stack:\"}),\" Python, FastAPI, React, TypeScript, SQLite, systemd, Docker Compose, Prometheus, Loki.\"]})]})}function j(t={}){let{wrapper:e}=t.components||{};return e?(0,s.jsx)(e,Object.assign({},t,{children:(0,s.jsx)(m,t)})):m(t)}var P=j;return x(S);})();\n;return Component;"
+    },
+    "_id": "projects/etsy-ecommerce-automation.mdx",
+    "_raw": {
+      "sourceFilePath": "projects/etsy-ecommerce-automation.mdx",
+      "sourceFileName": "etsy-ecommerce-automation.mdx",
+      "sourceFileDir": "projects",
+      "contentType": "mdx",
+      "flattenedPath": "projects/etsy-ecommerce-automation"
+    },
+    "type": "Project",
+    "path": "/projects/etsy-ecommerce-automation",
+    "slug": "etsy-ecommerce-automation"
+  },
+  {
+    "published": true,
+    "title": "Native Android App Portfolio",
+    "description": "Five solo-built mobile apps across Android, Kotlin, Java, Jetpack Compose, Flutter, Firebase, scraping, and release work.",
+    "date": "2023-01-01T00:00:00.000Z",
+    "body": {
+      "raw": "\nA portfolio of five mobile projects: an Eduka school diary client, a Lithuanian language helper, a stock sector tracker, a sleep audiobook timer, and a voice journaling app.\n\nThe work covers long-term native Android maintenance, custom HTTP clients, scraped service integrations, AES-encrypted login, Firebase Crashlytics/Analytics, Jetpack Compose, and newer Flutter builds.\n\n**Proof:** 5 solo-built apps, 120 commits over about 2 years on Eduka, 13 months of releases on Lithuanian Language Helper.\n",
+      "code": "var Component=(()=>{var d=Object.create;var a=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var m=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,h=Object.prototype.hasOwnProperty;var b=(n,e)=>()=>(e||n((e={exports:{}}).exports,e),e.exports),f=(n,e)=>{for(var o in e)a(n,o,{get:e[o],enumerable:!0})},i=(n,e,o,s)=>{if(e&&typeof e==\"object\"||typeof e==\"function\")for(let r of m(e))!h.call(n,r)&&r!==o&&a(n,r,{get:()=>e[r],enumerable:!(s=u(e,r))||s.enumerable});return n};var j=(n,e,o)=>(o=n!=null?d(g(n)):{},i(e||!n||!n.__esModule?a(o,\"default\",{value:n,enumerable:!0}):o,n)),k=n=>i(a({},\"__esModule\",{value:!0}),n);var l=b((y,c)=>{c.exports=_jsx_runtime});var F={};f(F,{default:()=>A,frontmatter:()=>v});var t=j(l()),v={title:\"Native Android App Portfolio\",description:\"Five solo-built mobile apps across Android, Kotlin, Java, Jetpack Compose, Flutter, Firebase, scraping, and release work.\",date:new Date(16725312e5),published:!0};function p(n){let e=Object.assign({p:\"p\",strong:\"strong\"},n.components);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(e.p,{children:\"A portfolio of five mobile projects: an Eduka school diary client, a Lithuanian language helper, a stock sector tracker, a sleep audiobook timer, and a voice journaling app.\"}),`\n`,(0,t.jsx)(e.p,{children:\"The work covers long-term native Android maintenance, custom HTTP clients, scraped service integrations, AES-encrypted login, Firebase Crashlytics/Analytics, Jetpack Compose, and newer Flutter builds.\"}),`\n`,(0,t.jsxs)(e.p,{children:[(0,t.jsx)(e.strong,{children:\"Proof:\"}),\" 5 solo-built apps, 120 commits over about 2 years on Eduka, 13 months of releases on Lithuanian Language Helper.\"]})]})}function x(n={}){let{wrapper:e}=n.components||{};return e?(0,t.jsx)(e,Object.assign({},n,{children:(0,t.jsx)(p,n)})):p(n)}var A=x;return k(F);})();\n;return Component;"
+    },
+    "_id": "projects/mobile-apps.mdx",
+    "_raw": {
+      "sourceFilePath": "projects/mobile-apps.mdx",
+      "sourceFileName": "mobile-apps.mdx",
+      "sourceFileDir": "projects",
+      "contentType": "mdx",
+      "flattenedPath": "projects/mobile-apps"
+    },
+    "type": "Project",
+    "path": "/projects/mobile-apps",
+    "slug": "mobile-apps"
+  },
+  {
+    "published": true,
+    "title": "Open Source AI Developer Tools",
+    "description": "Public AI developer tools for agent workflows, RAG document sync, voice dictation improvements, and shared project memory.",
+    "date": "2026-01-01T00:00:00.000Z",
+    "url": "https://github.com/SauliusDev/imp-agent",
+    "repository": "https://github.com/SauliusDev/imp-agent",
+    "body": {
+      "raw": "\nThese projects came from real friction in daily AI coding work.\n\nIMP Agent runs graph-based coding workflows through Claude Code, Codex CLI, or local commands with a local control plane. RAG Sync keeps source documents synced with RAGFlow using parser profiles, SQLite state, jobs, datasets, and chunk inspection.\n\nI also contributed language, task, hotkey, and paste behavior improvements to MySuperWhisper, and built mind for shared project context across AI coding tools.\n",
+      "code": "var Component=(()=>{var p=Object.create;var r=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var m=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,g=Object.prototype.hasOwnProperty;var f=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports),b=(e,t)=>{for(var n in t)r(e,n,{get:t[n],enumerable:!0})},i=(e,t,n,a)=>{if(t&&typeof t==\"object\"||typeof t==\"function\")for(let s of m(t))!g.call(e,s)&&s!==n&&r(e,s,{get:()=>t[s],enumerable:!(a=u(t,s))||a.enumerable});return e};var j=(e,t,n)=>(n=e!=null?p(h(e)):{},i(t||!e||!e.__esModule?r(n,\"default\",{value:e,enumerable:!0}):n,e)),x=e=>i(r({},\"__esModule\",{value:!0}),e);var d=f((I,c)=>{c.exports=_jsx_runtime});var A={};b(A,{default:()=>v,frontmatter:()=>w});var o=j(d()),w={title:\"Open Source AI Developer Tools\",description:\"Public AI developer tools for agent workflows, RAG document sync, voice dictation improvements, and shared project memory.\",date:new Date(17672256e5),published:!0,url:\"https://github.com/SauliusDev/imp-agent\",repository:\"https://github.com/SauliusDev/imp-agent\"};function l(e){let t=Object.assign({p:\"p\"},e.components);return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(t.p,{children:\"These projects came from real friction in daily AI coding work.\"}),`\n`,(0,o.jsx)(t.p,{children:\"IMP Agent runs graph-based coding workflows through Claude Code, Codex CLI, or local commands with a local control plane. RAG Sync keeps source documents synced with RAGFlow using parser profiles, SQLite state, jobs, datasets, and chunk inspection.\"}),`\n`,(0,o.jsx)(t.p,{children:\"I also contributed language, task, hotkey, and paste behavior improvements to MySuperWhisper, and built mind for shared project context across AI coding tools.\"})]})}function y(e={}){let{wrapper:t}=e.components||{};return t?(0,o.jsx)(t,Object.assign({},e,{children:(0,o.jsx)(l,e)})):l(e)}var v=y;return x(A);})();\n;return Component;"
+    },
+    "_id": "projects/opensource-ai-dev-tools.mdx",
+    "_raw": {
+      "sourceFilePath": "projects/opensource-ai-dev-tools.mdx",
+      "sourceFileName": "opensource-ai-dev-tools.mdx",
+      "sourceFileDir": "projects",
+      "contentType": "mdx",
+      "flattenedPath": "projects/opensource-ai-dev-tools"
+    },
+    "type": "Project",
+    "path": "/projects/opensource-ai-dev-tools",
+    "slug": "opensource-ai-dev-tools"
+  },
+  {
+    "published": true,
+    "title": "Quant Trading Research System",
+    "description": "Personal research system for market data, factor research, backtesting, risk metrics, monitoring, and a custom screener.",
+    "date": "2026-03-01T00:00:00.000Z",
+    "body": {
+      "raw": "\nPersonal WIP quant research system covering data collection, preprocessing, factor research, backtesting, risk metrics, monitoring, execution research, and a custom market screener.\n\nThe public version shows the system shape: adapters for market data, cleaning and validation, a research loop for factor testing, backtests, risk checks, monitoring, and a path toward execution.\n\nStrategy logic is intentionally omitted.\n",
+      "code": "var Component=(()=>{var h=Object.create;var s=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var p=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,u=Object.prototype.hasOwnProperty;var f=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports),x=(e,t)=>{for(var r in t)s(e,r,{get:t[r],enumerable:!0})},c=(e,t,r,o)=>{if(t&&typeof t==\"object\"||typeof t==\"function\")for(let a of p(t))!u.call(e,a)&&a!==r&&s(e,a,{get:()=>t[a],enumerable:!(o=l(t,a))||o.enumerable});return e};var k=(e,t,r)=>(r=e!=null?h(g(e)):{},c(t||!e||!e.__esModule?s(r,\"default\",{value:e,enumerable:!0}):r,e)),b=e=>c(s({},\"__esModule\",{value:!0}),e);var m=f((D,i)=>{i.exports=_jsx_runtime});var w={};x(w,{default:()=>_,frontmatter:()=>j});var n=k(m()),j={title:\"Quant Trading Research System\",description:\"Personal research system for market data, factor research, backtesting, risk metrics, monitoring, and a custom screener.\",date:new Date(17723232e5),published:!0};function d(e){let t=Object.assign({p:\"p\"},e.components);return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(t.p,{children:\"Personal WIP quant research system covering data collection, preprocessing, factor research, backtesting, risk metrics, monitoring, execution research, and a custom market screener.\"}),`\n`,(0,n.jsx)(t.p,{children:\"The public version shows the system shape: adapters for market data, cleaning and validation, a research loop for factor testing, backtests, risk checks, monitoring, and a path toward execution.\"}),`\n`,(0,n.jsx)(t.p,{children:\"Strategy logic is intentionally omitted.\"})]})}function y(e={}){let{wrapper:t}=e.components||{};return t?(0,n.jsx)(t,Object.assign({},e,{children:(0,n.jsx)(d,e)})):d(e)}var _=y;return b(w);})();\n;return Component;"
+    },
+    "_id": "projects/quant-trading-web3-ml-etl.mdx",
+    "_raw": {
+      "sourceFilePath": "projects/quant-trading-web3-ml-etl.mdx",
+      "sourceFileName": "quant-trading-web3-ml-etl.mdx",
+      "sourceFileDir": "projects",
+      "contentType": "mdx",
+      "flattenedPath": "projects/quant-trading-web3-ml-etl"
+    },
+    "type": "Project",
+    "path": "/projects/quant-trading-web3-ml-etl",
+    "slug": "quant-trading-web3-ml-etl"
+  }
+]

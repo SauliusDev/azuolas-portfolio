@@ -1,25 +1,63 @@
+"use client";
+import { Github, Mail, Twitter } from "lucide-react";
 import Link from "next/link";
-import { Nav } from "@/components/nav";
+import { Navigation } from "../components/nav";
+import { Card } from "../components/card";
 
-export default function ContactPage() {
-  return (
-    <main className="noise min-h-screen bg-black">
-      <Nav />
-      <section className="mx-auto flex min-h-screen max-w-4xl flex-col justify-center px-5 py-32 sm:px-8">
-        <p className="text-sm uppercase tracking-[0.3em] text-cyan-300/80">Contact</p>
-        <h1 className="mt-5 font-display text-5xl text-white sm:text-7xl">Let’s build the useful part first.</h1>
-        <p className="mt-7 text-lg leading-8 text-zinc-300">
-          I am available for freelance work around SaaS, automation dashboards, browser extensions, AI agent workflows, data systems, and mobile apps.
-        </p>
-        <div className="mt-10 flex flex-wrap gap-3">
-          <a href="mailto:azuolasbalbieris@gmail.com" className="rounded-full bg-white px-5 py-3 text-sm font-medium text-black transition hover:bg-cyan-200">
-            azuolasbalbieris@gmail.com
-          </a>
-          <Link href="/projects" className="rounded-full border border-white/15 px-5 py-3 text-sm font-medium text-white transition hover:border-white/40">
-            Back to projects
-          </Link>
-        </div>
-      </section>
-    </main>
-  );
+const socials = [
+	{
+		icon: <Twitter size={20} />,
+		href: "https://twitter.com/saulius d3v_",
+		label: "Twitter",
+		handle: "@saulius d3v_",
+	},
+	{
+		icon: <Mail size={20} />,
+		href: "mailto:dev@saulius d3v.com",
+		label: "Email",
+		handle: "dev@saulius d3v.com",
+	},
+	{
+		icon: <Github size={20} />,
+		href: "https://github.com/saulius d3v",
+		label: "Github",
+		handle: "saulius d3v",
+	},
+];
+
+export default function Example() {
+	return (
+		<div className=" bg-gradient-to-tl from-zinc-900/0 via-zinc-900 to-zinc-900/0">
+			<Navigation />
+			<div className="container flex items-center justify-center min-h-screen px-4 mx-auto">
+				<div className="grid w-full grid-cols-1 gap-8 mx-auto mt-32 sm:mt-0 sm:grid-cols-3 lg:gap-16">
+					{socials.map((s) => (
+						<Card>
+							<Link
+								href={s.href}
+								target="_blank"
+								className="p-4 relative flex flex-col items-center gap-4 duration-700 group md:gap-8 md:py-24  lg:pb-48  md:p-16"
+							>
+								<span
+									className="absolute w-px h-2/3 bg-gradient-to-b from-zinc-500 via-zinc-500/50 to-transparent"
+									aria-hidden="true"
+								/>
+								<span className="relative z-10 flex items-center justify-center w-12 h-12 text-sm duration-1000 border rounded-full text-zinc-200 group-hover:text-white group-hover:bg-zinc-900 border-zinc-500 bg-zinc-900 group-hover:border-zinc-200 drop-shadow-orange">
+									{s.icon}
+								</span>{" "}
+								<div className="z-10 flex flex-col items-center">
+									<span className="lg:text-xl font-medium duration-150 xl:text-3xl text-zinc-200 group-hover:text-white font-display">
+										{s.handle}
+									</span>
+									<span className="mt-4 text-sm text-center duration-1000 text-zinc-400 group-hover:text-zinc-200">
+										{s.label}
+									</span>
+								</div>
+							</Link>
+						</Card>
+					))}
+				</div>
+			</div>
+		</div>
+	);
 }

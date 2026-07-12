@@ -1,0 +1,21 @@
+{
+  "published": true,
+  "title": "Etsy Store Management System",
+  "description": "Private store operations dashboard with listings, orders, supplier costs, scheduler controls, live logs, metrics APIs, and VPS deployment.",
+  "date": "2025-01-01T00:00:00.000Z",
+  "body": {
+    "raw": "\nBuilt a private store management system for running operations from one dashboard. It brings together listing management, orders, supplier cost views, storefront metrics, scheduler controls, and live logs.\n\nThe system supports 1K+ active shop listings, 2K+ managed items, and 5K+ USD revenue, with 7 focused dashboard views backed by 35 API endpoints.\n\n**Stack:** Python, FastAPI, React, TypeScript, SQLite, systemd, Docker Compose, Prometheus, Loki.\n",
+    "code": "var Component=(()=>{var p=Object.create;var o=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var g=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,u=Object.prototype.hasOwnProperty;var y=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports),b=(t,e)=>{for(var n in e)o(t,n,{get:e[n],enumerable:!0})},a=(t,e,n,i)=>{if(e&&typeof e==\"object\"||typeof e==\"function\")for(let r of g(e))!u.call(t,r)&&r!==n&&o(t,r,{get:()=>e[r],enumerable:!(i=l(e,r))||i.enumerable});return t};var f=(t,e,n)=>(n=t!=null?p(h(t)):{},a(e||!t||!t.__esModule?o(n,\"default\",{value:t,enumerable:!0}):n,t)),x=t=>a(o({},\"__esModule\",{value:!0}),t);var d=y((w,c)=>{c.exports=_jsx_runtime});var S={};b(S,{default:()=>P,frontmatter:()=>v});var s=f(d()),v={title:\"Etsy Store Management System\",description:\"Private store operations dashboard with listings, orders, supplier costs, scheduler controls, live logs, metrics APIs, and VPS deployment.\",date:new Date(17356896e5),published:!0};function m(t){let e=Object.assign({p:\"p\",strong:\"strong\"},t.components);return(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(e.p,{children:\"Built a private store management system for running operations from one dashboard. It brings together listing management, orders, supplier cost views, storefront metrics, scheduler controls, and live logs.\"}),`\n`,(0,s.jsx)(e.p,{children:\"The system supports 1K+ active shop listings, 2K+ managed items, and 5K+ USD revenue, with 7 focused dashboard views backed by 35 API endpoints.\"}),`\n`,(0,s.jsxs)(e.p,{children:[(0,s.jsx)(e.strong,{children:\"Stack:\"}),\" Python, FastAPI, React, TypeScript, SQLite, systemd, Docker Compose, Prometheus, Loki.\"]})]})}function j(t={}){let{wrapper:e}=t.components||{};return e?(0,s.jsx)(e,Object.assign({},t,{children:(0,s.jsx)(m,t)})):m(t)}var P=j;return x(S);})();\n;return Component;"
+  },
+  "_id": "projects/etsy-ecommerce-automation.mdx",
+  "_raw": {
+    "sourceFilePath": "projects/etsy-ecommerce-automation.mdx",
+    "sourceFileName": "etsy-ecommerce-automation.mdx",
+    "sourceFileDir": "projects",
+    "contentType": "mdx",
+    "flattenedPath": "projects/etsy-ecommerce-automation"
+  },
+  "type": "Project",
+  "path": "/projects/etsy-ecommerce-automation",
+  "slug": "etsy-ecommerce-automation"
+}
