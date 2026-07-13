@@ -21,23 +21,26 @@ export const projectAssets: Record<string, { images: string[]; tags: string[]; m
       "/projects/mobile-apps/eduka-dienynas.png",
       "/projects/mobile-apps/lietuviu-kalbos-pagalbininkas.png",
       "/projects/mobile-apps/market-sectors.png",
-      "/projects/mobile-apps/whisperleaf.png",
       "/projects/mobile-apps/theta-app.png",
+      "/projects/mobile-apps/whisperleaf.png",
     ],
     tags: ["Kotlin", "Java", "Flutter", "Firebase"],
     metrics: ["5 solo apps", "120 commits", "13 months of releases"],
   },
   "opensource-ai-dev-tools": {
     images: [
+      "/projects/opensource-ai-dev-tools/thumbnail.png",
       "/projects/opensource-ai-dev-tools/imp-agent-hero.png",
       "/projects/opensource-ai-dev-tools/rag-sync-hero.png",
+      "/projects/opensource-ai-dev-tools/mind-hero.png",
     ],
     tags: ["Python", "RAGFlow", "Agents", "Open source"],
     metrics: ["Public repos", "Agent workflow runner", "RAG sync pipeline"],
   },
   "agentic-setup": {
     images: [
-      "/projects/agentic-setup/agentic-architecture-screenshot.png",
+      "/projects/agentic-setup/agentic-architecture-hero.png",
+      "/projects/agentic-setup/agentic-architecture-original.png",
     ],
     tags: ["Hermes", "RAGFlow", "Supermemory", "MCP"],
     metrics: ["Private RAG", "Persistent memory", "Tool-connected agents"],

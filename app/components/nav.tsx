@@ -26,7 +26,7 @@ export const Navigation: React.FC = () => {
       >
         <div className="container mx-auto flex items-center justify-between p-5">
           <Link href="/" className="flex items-center text-sky-100 hover:text-white" aria-label="Home">
-            <Image src="/favicon.png" alt="saulius d3v" width={32} height={32} className="rounded-xl bg-black" />
+            <Image src="/favicon-64.png" alt="saulius d3v" width={32} height={32} className="rounded-xl" />
           </Link>
           <div className="flex items-center gap-6">
             <Link href="/projects" className={linkClass}>Projects</Link>

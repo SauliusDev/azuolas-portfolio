@@ -27,6 +27,14 @@
   .wave-line {
     background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.7), rgba(59, 130, 246, 0.35), transparent);
   }
+  .subtle-wave-field {
+    background:
+      radial-gradient(ellipse at 20% 0%, rgba(56, 189, 248, 0.16), transparent 30rem),
+      radial-gradient(ellipse at 84% 12%, rgba(37, 99, 235, 0.14), transparent 28rem),
+      repeating-radial-gradient(ellipse at 50% -20%, rgba(125, 211, 252, 0.16) 0 1px, transparent 1px 28px);
+    mask-image: linear-gradient(to bottom, black 0%, rgba(0,0,0,0.8) 42%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 0%, rgba(0,0,0,0.8) 42%, transparent 100%);
+  }
   .edge-gallery {
     scrollbar-width: none;
     -ms-overflow-style: none;
