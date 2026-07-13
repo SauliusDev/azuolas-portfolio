@@ -12,13 +12,16 @@ export const Article: React.FC<Props> = ({ project }) => {
 
   return (
     <Link href={`/projects/${project.slug}`} className="block h-full">
-      <article className="flex h-full flex-col overflow-hidden">
+      <article className="relative flex h-full flex-col overflow-hidden rounded-2xl">
         {image ? (
-          <div className="relative aspect-[16/10] overflow-hidden border-b border-sky-900/30 bg-slate-950/80 p-2">
-            <img src={image} alt={`${project.title} preview`} className="h-full w-full object-contain opacity-100 transition duration-700 group-hover:scale-[1.02]" />
+          <div className="relative isolate aspect-[16/10] overflow-hidden">
+            <img src={image} alt="" aria-hidden="true" className="absolute inset-0 -z-10 h-full w-full scale-125 object-cover opacity-45 blur-2xl saturate-150" />
+            <div className="absolute inset-0 -z-10 bg-gradient-to-b from-slate-950/10 via-slate-950/20 to-slate-950/85" />
+            <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#061426] via-[#061426]/75 to-transparent" />
+            <img src={image} alt={`${project.title} preview`} className="relative mx-auto h-full w-full object-contain px-5 py-4 drop-shadow-[0_26px_70px_rgba(14,165,233,0.18)] transition duration-700 group-hover:scale-[1.015]" />
           </div>
         ) : null}
-        <div className="flex flex-1 flex-col p-4 md:p-7">
+        <div className="relative flex flex-1 flex-col bg-gradient-to-b from-[#061426]/90 via-[#061426]/70 to-[#061426]/40 p-4 md:p-7">
           <span className="text-xs text-sky-200/55">
             {project.date ? new Date(project.date).getFullYear() : "Project"}
           </span>

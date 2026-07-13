@@ -21,7 +21,7 @@ const socials = [
     icon: <Linkedin size={20} />,
     href: "https://www.linkedin.com/in/azuolas-saulius/",
     label: "LinkedIn",
-    handle: "solos",
+    handle: "Saulius",
   },
 ];
 
