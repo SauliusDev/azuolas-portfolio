@@ -168,6 +168,7 @@ export default function Particles({
 
 	const animate = () => {
 		clearContext();
+		drawConstellationLines();
 		circles.current.forEach((circle: Circle, i: number) => {
 			// Handle the alpha value
 			const edge = [
@@ -224,6 +225,31 @@ export default function Particles({
 			}
 		});
 		window.requestAnimationFrame(animate);
+	};
+
+	const drawConstellationLines = () => {
+		if (!context.current) return;
+		const maxDistance = 132;
+		for (let i = 0; i < circles.current.length; i++) {
+			const a = circles.current[i] as Circle;
+			for (let j = i + 1; j < circles.current.length; j++) {
+				const b = circles.current[j] as Circle;
+				const ax = a.x + a.translateX;
+				const ay = a.y + a.translateY;
+				const bx = b.x + b.translateX;
+				const by = b.y + b.translateY;
+				const distance = Math.hypot(ax - bx, ay - by);
+				if (distance > maxDistance) continue;
+
+				const alpha = (1 - distance / maxDistance) * 0.42 * Math.min(a.alpha, b.alpha);
+				context.current.beginPath();
+				context.current.moveTo(ax, ay);
+				context.current.lineTo(bx, by);
+				context.current.strokeStyle = `rgba(125, 211, 252, ${alpha})`;
+				context.current.lineWidth = 0.7;
+				context.current.stroke();
+			}
+		}
 	};
 
 	return (

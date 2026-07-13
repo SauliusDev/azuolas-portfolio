@@ -19,13 +19,14 @@ export default async function PostPage({ params }: Props) {
 
   const assets = assetsFor(project.slug);
   const gallery = assets.images;
+  const hasSingleScreenshot = gallery.length === 1;
 
   return (
     <div className="wave-bg min-h-screen overflow-hidden">
       <Header project={project} />
       <main className="pb-20">
         {gallery.length ? (
-          <section className="relative -mt-1 w-screen overflow-hidden py-10 sm:py-14" aria-label={`${project.title} screenshots`}>
+          <section className="relative z-0 w-screen overflow-hidden border-t border-sky-300/10 py-10 sm:py-14" aria-label={`${project.title} screenshots`}>
             <div className="pointer-events-none absolute inset-0 -z-10">
               <img src={gallery[0]} alt="" aria-hidden="true" className="h-full w-full scale-110 object-cover opacity-18 blur-3xl saturate-150" />
               <div className="absolute inset-0 bg-gradient-to-b from-slate-950/15 via-[#061426]/65 to-[#020617]" />
@@ -34,8 +35,8 @@ export default async function PostPage({ params }: Props) {
               <p className="text-xs uppercase tracking-[0.28em] text-sky-300/55">Gallery</p>
               <h2 className="mt-2 font-display text-2xl text-sky-50">Screenshots</h2>
             </div>
-            <div className="image-bleed-mask">
-              <div className="edge-gallery flex snap-x snap-mandatory gap-8 overflow-x-auto overflow-y-hidden scroll-smooth overscroll-x-contain px-6 pb-6 sm:px-10 lg:px-[max(2.5rem,calc((100vw-72rem)/2))]">
+            <div className={hasSingleScreenshot ? "" : "image-bleed-mask"}>
+              <div className={`edge-gallery flex snap-x snap-mandatory gap-8 overflow-x-auto overflow-y-hidden scroll-smooth overscroll-x-contain px-6 pb-6 sm:px-10 lg:px-[max(2.5rem,calc((100vw-72rem)/2))] ${hasSingleScreenshot ? "justify-center" : ""}`}>
                 {gallery.map((image, index) => (
                   <img
                     key={image}
