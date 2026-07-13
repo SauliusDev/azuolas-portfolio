@@ -9,7 +9,7 @@ const socials = [
     icon: <Mail size={20} />,
     href: "mailto:azuolasbalbieris@gmail.com",
     label: "Email",
-    handle: "azuolasbalbieris@gmail.com",
+    handle: "Send email",
   },
   {
     icon: <Github size={20} />,
@@ -21,7 +21,7 @@ const socials = [
     icon: <Linkedin size={20} />,
     href: "https://www.linkedin.com/in/azuolas-saulius/",
     label: "LinkedIn",
-    handle: "azuolas-saulius",
+    handle: "Solus",
   },
 ];
 
@@ -39,7 +39,7 @@ export default function ContactPage() {
                   {s.icon}
                 </span>
                 <div className="z-10 flex flex-col items-center text-center">
-                  <span className="break-all font-display text-lg font-medium text-sky-50 duration-150 group-hover:text-white xl:text-2xl">
+                  <span className="font-display text-lg font-medium text-sky-50 duration-150 group-hover:text-white xl:text-2xl">
                     {s.handle}
                   </span>
                   <span className="mt-4 text-sm text-sky-100/55 duration-500 group-hover:text-sky-100/80">

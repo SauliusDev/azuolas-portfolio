@@ -31,11 +31,11 @@ export const Header: React.FC<Props> = ({ project }) => {
     return () => observer.disconnect();
   }, []);
 
-  const navTone = isIntersecting ? "text-sky-100/65 hover:text-sky-100" : "text-slate-700 hover:text-slate-950";
+  const navTone = "text-sky-100/65 hover:text-sky-100";
 
   return (
     <header ref={ref} className="relative isolate overflow-hidden bg-gradient-to-br from-slate-950 via-sky-950 to-slate-950">
-      <div className={`fixed inset-x-0 top-0 z-50 border-b backdrop-blur duration-200 lg:backdrop-blur-none ${isIntersecting ? "border-transparent bg-slate-950/0 lg:bg-transparent" : "border-sky-900/20 bg-white/80 lg:border-transparent"}`}>
+      <div className={`fixed inset-x-0 top-0 z-50 border-b duration-200 ${isIntersecting ? "border-transparent bg-slate-950/0 backdrop-blur-none" : "border-sky-900/40 bg-slate-950/70 backdrop-blur-2xl"}`}>
         <div className="container mx-auto flex flex-row-reverse items-center justify-between p-6">
           <div className="flex items-center gap-7">
             <Link target="_blank" href="https://www.linkedin.com/in/azuolas-saulius/" aria-label="LinkedIn">

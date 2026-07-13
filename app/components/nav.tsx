@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { ArrowLeft, Github, Linkedin } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
 
@@ -25,9 +25,8 @@ export const Navigation: React.FC = () => {
         }`}
       >
         <div className="container mx-auto flex items-center justify-between p-5">
-          <Link href="/" className="flex items-center gap-3 text-sky-100 hover:text-white">
-            <Image src="/favicon.png" alt="saulius d3v" width={28} height={28} className="rounded-lg" />
-            <ArrowLeft className="h-5 w-5" />
+          <Link href="/" className="flex items-center text-sky-100 hover:text-white" aria-label="Home">
+            <Image src="/favicon.png" alt="saulius d3v" width={32} height={32} className="rounded-xl bg-black" />
           </Link>
           <div className="flex items-center gap-6">
             <Link href="/projects" className={linkClass}>Projects</Link>

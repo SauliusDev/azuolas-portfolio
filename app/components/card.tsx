@@ -23,14 +23,14 @@ export const Card: React.FC<PropsWithChildren> = ({ children }) => {
   return (
     <div
       onMouseMove={onMouseMove}
-      className="group relative overflow-hidden rounded-2xl border border-sky-300/12 bg-slate-950/40 duration-500 hover:-translate-y-0.5 hover:border-sky-300/40 hover:bg-sky-950/20"
+      className="group relative h-full overflow-hidden rounded-2xl border border-sky-300/12 bg-slate-950/40 duration-500 hover:-translate-y-0.5 hover:border-sky-300/40 hover:bg-sky-950/20"
     >
       <div className="pointer-events-none">
         <div className="absolute inset-0 z-0 transition duration-1000 [mask-image:linear-gradient(black,transparent)]" />
         <motion.div className="absolute inset-0 z-10 bg-gradient-to-br via-sky-100/10 opacity-70 transition duration-1000 group-hover:opacity-100" style={style} />
         <motion.div className="absolute inset-0 z-10 opacity-0 mix-blend-overlay transition duration-1000 group-hover:opacity-100" style={style} />
       </div>
-      <div className="relative z-20">{children}</div>
+      <div className="relative z-20 h-full">{children}</div>
     </div>
   );
 };
