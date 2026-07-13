@@ -3,13 +3,16 @@ title: Buff Scout SaaS Browser Extension
 description: Paid Chrome MV3 extension and Flask SaaS backend for CS skin traders, with Steam login, Stripe subscriptions, account dashboard, docs, and market overlays.
 date: 2024-01-01
 published: true
-url: https://buffscout.com/
 ---
 
-Built a paid Chrome MV3 extension and Flask SaaS site for CS skin traders. Buff Scout overlays market context directly on trading pages, including ratio, supply, ask price, and Pro filters.
+Buff Scout is a Chrome extension and SaaS website I built for CS skin traders who need faster market context while browsing trading pages. Instead of making users open Buff163 separately and compare prices by hand, the extension adds the key market numbers directly onto CSGORoll and CSGOEmpire item cards.
 
-The backend handles Steam OpenID login, extension auth, Stripe subscriptions, license activation, dashboard, docs, download, and pricing pages.
+The extension shows Buff ask price, available supply, and coin ratio inside the page. Pro users can also filter out items below their chosen ratio or supply threshold, which makes it easier to scan large trading pages without wasting time on weak offers.
 
-**Proof:** 200+ users, about €500 earned after launch, $20 monthly Pro plan, real product site, auth, payments, docs, and extension UI.
+I built the extension, backend, website, authentication flow, payment flow, and portfolio demo setup. The web app includes Steam sign in, a dashboard, pricing page, Chrome download page, documentation, Stripe subscription checkout, and subscription management.
 
-**Stack:** Chrome MV3, JavaScript, Flask, MySQL, Steam OpenID, Stripe.
+The backend connects the extension to user accounts, subscription status, license activation, and cached market data.
+
+The product launched with a $20 monthly Pro plan, reached 200+ users, and earned about €500 after launch. The portfolio screenshots show the product experience with safe demo data.
+
+I later shut the product down because I moved focus to other projects, but it remains a strong full-stack case study: browser extension, SaaS backend, payments, auth, product website, and a real launch.

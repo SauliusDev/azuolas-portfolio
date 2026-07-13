@@ -5,8 +5,12 @@ date: 2025-01-01
 published: true
 ---
 
-Built a private store management system for running operations from one dashboard. It brings together listing management, orders, supplier cost views, storefront metrics, scheduler controls, and live logs.
+This project is a private Etsy store management system I built to make day-to-day store operations easier to run from one dashboard.
 
-The system supports 1K+ active shop listings, 2K+ managed items, and 5K+ USD revenue, with 7 focused dashboard views backed by 35 API endpoints.
+The dashboard includes seven focused views: listings, orders, suppliers, metrics, deactivations, scheduler control, and logs. It supports a high-volume catalog with 3K+ listings tracked, 775+ active listings, and $5K+ storefront revenue, backed by 35 API endpoints.
 
-**Stack:** Python, FastAPI, React, TypeScript, SQLite, systemd, Docker Compose, Prometheus, Loki.
+The backend is Python and FastAPI, with SQLite used for catalog and order/supplier data. The frontend is React, TypeScript, and Tailwind.
+
+The deployment runs on a private VPS with systemd services, Docker Compose, Prometheus, Loki, and private remote access.
+
+The work was focused on practical store operations: checking inventory, reviewing order status, seeing cost/profit data, refreshing listings, monitoring logs, and giving the system a clean control surface without needing to SSH into the server.

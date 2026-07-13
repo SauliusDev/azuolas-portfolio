@@ -18,6 +18,9 @@ export const projectAssets: Record<string, { images: string[]; tags: string[]; m
   "mobile-apps": {
     images: [
       "/projects/mobile-apps/thumbnail-two.png",
+      "/projects/mobile-apps/eduka-dienynas.png",
+      "/projects/mobile-apps/lietuviu-kalbos-pagalbininkas.png",
+      "/projects/mobile-apps/market-sectors.png",
       "/projects/mobile-apps/whisperleaf.png",
       "/projects/mobile-apps/theta-app.png",
     ],

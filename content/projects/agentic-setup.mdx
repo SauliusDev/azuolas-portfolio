@@ -1,12 +1,16 @@
 ---
 title: Advanced AI Agent Workspace
 description: Local-first AI agent environment with Hermes, Codex, RAGFlow, Supermemory, MCP tools, skills, notes, and private networking.
-date: 2026-02-01
+date: 2026-01-01
 published: true
 ---
 
-Built a local-first AI agent environment connecting Hermes, Codex, RAGFlow, Supermemory, MCP tools, custom skills, Obsidian notes, and Tailscale networking.
+This project is a private AI-agent workspace for development, research, writing, and automation.
 
-The system gives agents persistent memory, private document retrieval, reusable workflow skills, and real tool access through terminal, files, browser, docs, and messaging while keeping private RAG and memory services off the public internet.
+I built it because normal AI chats are too isolated: they forget context, cannot reliably search private documents, and need repeated setup. This system lets agents remember durable facts, retrieve private knowledge, use real tools, and follow reusable workflows.
 
-Public screenshots and copy avoid private IPs, tokens, machine paths, and personal memory contents.
+The setup connects Hermes/Codex-style agents with self-hosted RAGFlow for document retrieval, Supermemory for persistent memory and graph recall, MCP servers for tool access, and an Obsidian/Atlas knowledge vault for notes and runbooks.
+
+Privacy is built in. RAG and memory services stay behind a private Tailscale network instead of being exposed publicly.
+
+The result is an agentic workbench: agents can search documents, recall context, use tools, and support repeatable coding, research, documentation, and automation workflows.
