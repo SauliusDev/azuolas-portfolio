@@ -23,7 +23,7 @@ export default async function ProjectsPage() {
             Projects
           </h2>
           <p className="mt-4 leading-7 text-slate-300/75">
-            Minimal case studies across SaaS, automation, AI agents, mobile, and data systems, with real screenshots wherever the project has safe public visuals.
+            Minimal case studies across SaaS, automation, AI agents, mobile, and data systems. Screenshots stay inside project pages for now.
           </p>
         </div>
         <div className="h-px w-full wave-line" />
