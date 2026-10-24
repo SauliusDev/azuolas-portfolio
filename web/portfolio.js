@@ -77,7 +77,7 @@ function startGallery() {
     await warm(nextIndex);
     if (!reduceMotion) {
       image.classList.add('leaving', `to-${direction}`);
-      await wait(150);
+      await wait(90);
     }
     index = nextIndex;
     image.src = source;
@@ -86,7 +86,7 @@ function startGallery() {
     if (!reduceMotion) {
       image.className = `gallery-image entering from-${direction}`;
       requestAnimationFrame(() => requestAnimationFrame(() => image.className = 'gallery-image'));
-      await wait(290);
+      await wait(200);
     }
     busy = false;
     warm(index + 1);
