@@ -54,6 +54,18 @@ function startGallery() {
   let touchStart = 0;
   let busy = false;
   const wait = duration => new Promise(resolve => setTimeout(resolve, duration));
+  const warmed = new Map();
+  const warm = position => {
+    const target = (position + project.gallery.length) % project.gallery.length;
+    if (!warmed.has(target)) {
+      const preload = new Image();
+      preload.src = project.gallery[target];
+      warmed.set(target, preload.decode().catch(() => {}));
+    }
+    return warmed.get(target);
+  };
+  warm(1);
+  warm(project.gallery.length - 1);
 
   async function show(next) {
     if (busy) return;
@@ -62,9 +74,7 @@ function startGallery() {
     busy = true;
     const direction = next > index ? 'next' : 'prev';
     const source = project.gallery[nextIndex];
-    const preload = new Image();
-    preload.src = source;
-    await preload.decode().catch(() => {});
+    await warm(nextIndex);
     if (!reduceMotion) {
       image.classList.add('leaving', `to-${direction}`);
       await wait(150);
@@ -79,6 +89,8 @@ function startGallery() {
       await wait(290);
     }
     busy = false;
+    warm(index + 1);
+    warm(index - 1);
   }
 
   gallery.querySelector('.gallery-prev').addEventListener('click', () => show(index - 1));
